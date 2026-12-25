@@ -1,0 +1,2437 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Добрые Семена — предложение по приложению</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E5D5D' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z'/%3E%3Cpath d='M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F5F4F0;
+      --paper: #FFFFFF;
+      --soft: #EEF0EA;
+      --ink: #222625;
+      --sub: #666F6C;
+      --line: #E2E5DE;
+      --primary: #0E5D5D;
+      --primary-hover: #0B4D4D;
+      --primary-soft: #E5F0EE;
+      --sprout: #9ABF00;
+      --lime-soft: #EBF4CC;
+      --lime-line: #D4E49A;
+      --lime-ink: #1D3528;
+      --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Onest', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    button, a, input, select {
+      font-family: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top tiny bar */
+    .topbar {
+      padding: 20px 0 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+    }
+
+    .brand-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: var(--primary);
+      color: var(--lime-soft);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .topbar-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--sub);
+    }
+
+    .topbar-links a:hover {
+      color: var(--primary);
+    }
+
+    /* ================= BLOCK 1: HERO ================= */
+    .hero {
+      padding: 28px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: 44px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 5px 12px;
+      border-radius: 99px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(30px, 3.8vw, 48px);
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    .hero-lead {
+      margin: 0 0 26px;
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--sub);
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 22px;
+      border-radius: 11px;
+      font-size: 14.5px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: background-color 180ms var(--ease), border-color 180ms var(--ease), transform 140ms var(--ease);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-soft {
+      background: var(--paper);
+      color: var(--ink);
+      border-color: var(--line);
+    }
+
+    .btn-soft:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .fact-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .fact-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--lime-ink);
+      background: var(--lime-soft);
+      border: 1px solid var(--lime-line);
+      padding: 6px 12px;
+      border-radius: 99px;
+    }
+
+    /* ================= INTERACTIVE PHONE (DESIGN A) ================= */
+    .phone-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .phone {
+      width: 100%;
+      max-width: 356px;
+      height: 696px;
+      background: var(--bg);
+      border-radius: 40px;
+      border: 8px solid #2A2E2E;
+      box-shadow:
+        0 26px 52px -22px rgba(14, 93, 93, 0.24),
+        0 4px 12px rgba(34, 38, 37, 0.08);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink);
+      background: var(--bg);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .island {
+      width: 78px;
+      height: 22px;
+      border-radius: 99px;
+      background: #1F2323;
+      position: absolute;
+      left: 50%;
+      top: 7px;
+      transform: translateX(-50%);
+    }
+
+    .status-icons {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .app-header {
+      padding: 6px 13px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--bg);
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .app-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .app-logo {
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: var(--lime-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .app-title-wrap {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .app-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .city-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      border: 0;
+      background: transparent;
+      padding: 2px 0 0;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--primary);
+      white-space: nowrap;
+    }
+
+    .city-toggle:hover {
+      opacity: 0.8;
+    }
+
+    .city-menu {
+      position: absolute;
+      left: 50px;
+      top: 46px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 4px;
+      display: none;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 150px;
+      box-shadow: 0 12px 26px -10px rgba(34, 38, 37, 0.22);
+      z-index: 30;
+    }
+
+    .city-menu.open {
+      display: flex;
+    }
+
+    .city-opt {
+      border: 0;
+      background: transparent;
+      text-align: left;
+      padding: 7px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .city-opt:hover {
+      background: var(--soft);
+    }
+
+    .city-opt.active {
+      background: var(--lime-soft);
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .cart-trigger {
+      height: 34px;
+      padding: 0 9px;
+      border-radius: 11px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      transition: background-color 160ms var(--ease);
+    }
+
+    .cart-trigger:hover {
+      background: var(--soft);
+    }
+
+    .cart-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 99px;
+      background: var(--sprout);
+      color: #1D2A14;
+      font-size: 10px;
+      font-weight: 700;
+      transition: transform 200ms var(--ease);
+    }
+
+    .cart-badge.bump {
+      transform: scale(1.26);
+    }
+
+    .app-screen {
+      flex: 1;
+      overflow-y: auto;
+      padding: 2px 13px 12px;
+      scrollbar-width: thin;
+      scrollbar-color: #D2D6CE transparent;
+    }
+
+    .app-screen::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .app-screen::-webkit-scrollbar-thumb {
+      background: #D2D6CE;
+      border-radius: 99px;
+    }
+
+    .tab-pane {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .tab-pane.active {
+      display: flex;
+    }
+
+    /* Reminder mini card on Catalog */
+    .reminder-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 10px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .reminder-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--lime-soft);
+      padding: 2.5px 7px;
+      border-radius: 99px;
+      margin-bottom: 4px;
+    }
+
+    .reminder-title {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+
+    .reminder-sub {
+      font-size: 10px;
+      color: var(--sub);
+      margin-top: 2px;
+    }
+
+    .reminder-go {
+      border: 0;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 7px 10px;
+      border-radius: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .reminder-go:hover {
+      background: #D8E9E6;
+    }
+
+    /* Chips */
+    .chips {
+      display: flex;
+      gap: 5px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+
+    .chips::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 11px;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 99px;
+      white-space: nowrap;
+      transition: all 160ms var(--ease);
+    }
+
+    .chip:hover {
+      border-color: var(--primary);
+    }
+
+    .chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    /* Products Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .prod-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .prod-img-wrap {
+      position: relative;
+      height: 88px;
+      background: var(--soft);
+      overflow: hidden;
+    }
+
+    .prod-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .prod-badge {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      font-size: 9px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 99px;
+      background: var(--lime-soft);
+      color: var(--primary);
+    }
+
+    .prod-badge.alt {
+      background: rgba(255, 255, 255, 0.94);
+    }
+
+    .prod-body {
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex: 1;
+    }
+
+    .prod-name {
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+
+    .prod-meta {
+      font-size: 9.5px;
+      color: var(--sub);
+    }
+
+    .prod-foot {
+      margin-top: auto;
+      padding-top: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+    }
+
+    .prod-price {
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .add-btn {
+      border: 0;
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 99px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background-color 160ms var(--ease), transform 120ms var(--ease);
+    }
+
+    .add-btn:hover {
+      background: var(--primary-hover);
+    }
+
+    .add-btn:active {
+      transform: scale(0.95);
+    }
+
+    .add-btn.in-cart {
+      background: var(--lime-soft);
+      color: var(--primary);
+    }
+
+    /* Garden Tab */
+    .garden-hero {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .garden-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .garden-tag {
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--lime-soft);
+      padding: 2.5px 8px;
+      border-radius: 99px;
+    }
+
+    .garden-day {
+      font-size: 10px;
+      color: var(--sub);
+      font-weight: 500;
+    }
+
+    .garden-name {
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .garden-note {
+      font-size: 10.5px;
+      color: var(--sub);
+    }
+
+    .progress-track {
+      height: 6px;
+      border-radius: 99px;
+      background: var(--soft);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      border-radius: 99px;
+      background: var(--sprout);
+      transition: width 260ms var(--ease), background-color 260ms var(--ease);
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 9.5px;
+      color: var(--sub);
+    }
+
+    .mini-btn {
+      align-self: flex-start;
+      border: 1px solid var(--lime-line);
+      background: #F4F8E4;
+      color: var(--primary);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 99px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 160ms var(--ease);
+    }
+
+    .mini-btn.done {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .repeat-card {
+      background: var(--lime-soft);
+      border: 1px solid var(--lime-line);
+      border-radius: 15px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      color: var(--lime-ink);
+    }
+
+    .repeat-card h4 {
+      margin: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .repeat-card p {
+      margin: 0;
+      font-size: 10.5px;
+      line-height: 1.35;
+      opacity: 0.88;
+    }
+
+    .repeat-action {
+      align-self: flex-start;
+      border: 0;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 99px;
+    }
+
+    .repeat-action:hover {
+      background: var(--primary-hover);
+    }
+
+    /* Calendar / Calculator Switch */
+    .seg-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--soft);
+      padding: 3px;
+      border-radius: 11px;
+      gap: 3px;
+    }
+
+    .seg-btn {
+      border: 0;
+      background: transparent;
+      color: var(--sub);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 6px 8px;
+      border-radius: 8px;
+      transition: all 160ms var(--ease);
+    }
+
+    .seg-btn.active {
+      background: var(--paper);
+      color: var(--primary);
+      box-shadow: 0 1px 3px rgba(34, 38, 37, 0.08);
+    }
+
+    .climate-card {
+      background: var(--primary-soft);
+      border: 1px solid #C8DFDC;
+      border-radius: 14px;
+      padding: 10px 11px;
+    }
+
+    .climate-city {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 3px;
+    }
+
+    .climate-text {
+      font-size: 10.5px;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .todo-item {
+      width: 100%;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      border-radius: 12px;
+      padding: 9px 10px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      text-align: left;
+      color: var(--ink);
+    }
+
+    .todo-check {
+      width: 18px;
+      height: 18px;
+      border-radius: 6px;
+      border: 1.8px solid var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #FFFFFF;
+      background: #FFFFFF;
+    }
+
+    .todo-item.done .todo-check {
+      background: var(--primary);
+    }
+
+    .todo-text {
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.25;
+      flex: 1;
+    }
+
+    .todo-date {
+      font-size: 9.5px;
+      color: var(--sub);
+      display: block;
+      font-weight: 400;
+      margin-top: 1px;
+    }
+
+    .todo-item.done .todo-text {
+      text-decoration: line-through;
+      color: var(--sub);
+    }
+
+    /* Calculator Card */
+    .calc-box {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .calc-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--sub);
+      margin-bottom: 5px;
+    }
+
+    .calc-cultures {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+    }
+
+    .cult-btn {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 6px 4px;
+      border-radius: 9px;
+    }
+
+    .cult-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .range-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+
+    .range-val {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    input[type="range"].calc-range {
+      width: 100%;
+      accent-color: var(--primary);
+    }
+
+    .calc-result {
+      background: var(--lime-soft);
+      border: 1px solid var(--lime-line);
+      border-radius: 12px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .calc-res-num {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--lime-ink);
+    }
+
+    .calc-res-sub {
+      font-size: 10.5px;
+      color: var(--lime-ink);
+      opacity: 0.85;
+    }
+
+    /* Profile Tab */
+    .profile-bonus {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bonus-num {
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .bonus-sub {
+      font-size: 10.5px;
+      opacity: 0.86;
+      margin-top: 4px;
+    }
+
+    .bonus-tag {
+      background: var(--lime-soft);
+      color: var(--primary);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 99px;
+      white-space: nowrap;
+    }
+
+    .order-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .order-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .order-status {
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--lime-soft);
+      padding: 2.5px 7px;
+      border-radius: 99px;
+    }
+
+    .order-meta {
+      font-size: 10.5px;
+      color: var(--sub);
+      line-height: 1.4;
+    }
+
+    /* Bottom Tabbar */
+    .tabbar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      padding: 7px 6px 12px;
+      background: var(--paper);
+      border-top: 1px solid var(--line);
+      flex-shrink: 0;
+    }
+
+    .tab-btn {
+      border: 0;
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      padding: 3px 2px;
+      font-size: 9.5px;
+      font-weight: 500;
+      color: var(--sub);
+    }
+
+    .tab-btn svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .tab-btn.active {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    /* Cart Sheet Overlay inside iPhone */
+    .cart-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(34, 38, 37, 0.36);
+      display: none;
+      align-items: flex-end;
+      z-index: 40;
+    }
+
+    .cart-overlay.open {
+      display: flex;
+    }
+
+    .cart-sheet {
+      width: 100%;
+      max-height: 82%;
+      background: var(--paper);
+      border-radius: 22px 22px 0 0;
+      padding: 12px 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overflow-y: auto;
+    }
+
+    .sheet-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .sheet-head h3 {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 700;
+    }
+
+    .sheet-close {
+      border: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 99px;
+      background: var(--soft);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1;
+    }
+
+    .cart-items {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .cart-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 7px 9px;
+    }
+
+    .cart-line-name {
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .cart-line-price {
+      font-size: 10px;
+      color: var(--sub);
+    }
+
+    .qty-ctrl {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .qty-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1;
+      padding: 0;
+    }
+
+    .qty-val {
+      font-size: 11px;
+      font-weight: 700;
+      min-width: 14px;
+      text-align: center;
+    }
+
+    .deliv-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+    }
+
+    .deliv-btn {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 10px;
+      font-weight: 600;
+      padding: 6px 4px;
+      border-radius: 9px;
+    }
+
+    .deliv-btn.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .sheet-total {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding-top: 6px;
+      border-top: 1px solid var(--line);
+    }
+
+    .checkout-btn {
+      border: 0;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 11px;
+      border-radius: 12px;
+    }
+
+    .checkout-btn:hover {
+      background: var(--primary-hover);
+    }
+
+    .empty-msg {
+      font-size: 11.5px;
+      color: var(--sub);
+      text-align: center;
+      padding: 14px 0;
+    }
+
+    .order-done {
+      background: var(--lime-soft);
+      border: 1px solid var(--lime-line);
+      color: var(--lime-ink);
+      border-radius: 12px;
+      padding: 11px;
+      font-size: 11.5px;
+      line-height: 1.4;
+      display: none;
+    }
+
+    .order-done.show {
+      display: block;
+    }
+
+    .phone-caption {
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: var(--sub);
+      text-align: center;
+      max-width: 340px;
+    }
+
+    /* ================= SECTIONS ================= */
+    .section {
+      padding: 46px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-head {
+      margin-bottom: 24px;
+    }
+
+    .step-kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 4px 10px;
+      border-radius: 99px;
+      margin-bottom: 10px;
+    }
+
+    .section h2 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .section-lead {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--sub);
+      max-width: 660px;
+      line-height: 1.45;
+    }
+
+    /* Block 2: Formats */
+    .formats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+
+    .format-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .format-card.featured {
+      border-color: var(--primary);
+      box-shadow: 0 12px 30px -20px rgba(14, 93, 93, 0.25);
+    }
+
+    .format-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      min-height: 46px;
+    }
+
+    .format-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    .format-badge {
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--lime-soft);
+      color: var(--primary);
+      padding: 3px 9px;
+      border-radius: 99px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .format-price {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+
+    .format-price-sub {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--sub);
+      margin-top: 4px;
+    }
+
+    .format-desc {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    .format-notes {
+      margin: 0;
+      padding: 12px 0 0;
+      border-top: 1px solid var(--line);
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13px;
+      line-height: 1.4;
+      color: var(--sub);
+    }
+
+    .format-notes strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Step 2: Modules */
+    .sub-heading {
+      margin: 0 0 14px;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .sub-heading span {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--sub);
+    }
+
+    .modules-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .mod-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .mod-head {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .mod-ic {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--lime-soft);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .mod-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .mod-desc {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.4;
+      color: var(--sub);
+    }
+
+    .estimate-note {
+      margin: 18px 0 0;
+      font-size: 13.5px;
+      color: var(--sub);
+    }
+
+    /* Block 3: Moderation & Terms */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .info-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .info-card h3 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .info-intro {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 10px 12px;
+      border-radius: 11px;
+    }
+
+    .clean-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--sub);
+    }
+
+    .clean-list li {
+      position: relative;
+      padding-left: 16px;
+    }
+
+    .clean-list li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--sprout);
+    }
+
+    .clean-list strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Block 4: Final CTA */
+    .final-section {
+      padding: 40px 0 56px;
+    }
+
+    .final-card {
+      background: var(--paper);
+      border: 1.5px solid var(--primary);
+      border-radius: 18px;
+      padding: 28px 30px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .final-card h3 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .final-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--sub);
+      max-width: 520px;
+      line-height: 1.45;
+    }
+
+    .final-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: nowrap;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 980px) {
+      .final-actions {
+        flex-wrap: wrap;
+      }
+    }
+
+    .page-foot {
+      padding: 0 0 30px;
+      font-size: 12.5px;
+      color: var(--sub);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: #222625;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 10px 16px;
+      border-radius: 10px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+      z-index: 60;
+      box-shadow: 0 12px 26px rgba(34, 38, 37, 0.22);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero-lead {
+        max-width: none;
+      }
+
+      .formats-grid,
+      .modules-grid,
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .final-card {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 0 16px;
+      }
+
+      .topbar-links {
+        gap: 12px;
+        font-size: 12.5px;
+      }
+
+      .hero {
+        padding: 20px 0 40px;
+      }
+
+      .hero-lead {
+        font-size: 15.5px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .hero-actions,
+      .final-actions {
+        width: 100%;
+      }
+
+      .phone {
+        height: 660px;
+        border-width: 6px;
+        border-radius: 34px;
+      }
+
+      .final-card {
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-mark">
+        <span class="brand-dot" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        </span>
+        Добрые Семена · Концепция приложения
+      </div>
+      <nav class="topbar-links" aria-label="Разделы">
+        <a href="#variants">Варианты и цены</a>
+        <a href="#moderation">Про модерацию</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= BLOCK 1: HERO ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Предложение для «Добрые Семена» · Демо-концепция</div>
+          <h1>Приложение «Добрые Семена», в которое возвращаются весь сезон</h1>
+          <p class="hero-lead">
+            Подключаем к вашему действующему магазину и личным кабинетам — вести два каталога не придётся.
+            Добавляем «Мой огород» и напоминания, чтобы покупатели заказывали напрямую у вас.
+          </p>
+          <div class="hero-actions">
+            <a href="#variants" class="btn btn-primary">Варианты и цены</a>
+            <a href="#prototype" class="btn btn-soft">Попробовать прототип</a>
+          </div>
+          <div class="fact-pills">
+            <span class="fact-pill">Единая база с сайтом</span>
+            <span class="fact-pill">iPhone + Android</span>
+            <span class="fact-pill">Поэтапная оплата</span>
+          </div>
+        </div>
+
+        <div class="phone-col" id="prototype">
+          <div class="phone" role="region" aria-label="Интерактивный макет приложения Добрые Семена">
+            <div class="status-bar">
+              <span>9:41</span>
+              <span class="island" aria-hidden="true"></span>
+              <span class="status-icons" aria-hidden="true">
+                <svg width="13" height="10" viewBox="0 0 13 10" fill="currentColor"><rect x="0" y="6" width="2" height="4" rx="0.5"/><rect x="3.5" y="4" width="2" height="6" rx="0.5"/><rect x="7" y="2" width="2" height="8" rx="0.5"/><rect x="10.5" y="0" width="2" height="10" rx="0.5"/></svg>
+                <svg width="18" height="10" viewBox="0 0 18 10" fill="none"><rect x="0.6" y="0.6" width="14.8" height="8.8" rx="2.2" stroke="currentColor" stroke-width="1.2"/><rect x="2.4" y="2.4" width="11.2" height="5.2" rx="1" fill="currentColor"/><rect x="16.2" y="3.2" width="1.4" height="3.6" rx="0.6" fill="currentColor"/></svg>
+              </span>
+            </div>
+
+            <div class="app-header">
+              <div class="app-brand">
+                <div class="app-logo" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+                </div>
+                <div class="app-title-wrap">
+                  <span class="app-title">Добрые Семена</span>
+                  <button class="city-toggle" type="button" id="cityToggle" aria-expanded="false" aria-haspopup="listbox">
+                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span id="currentCityLabel">Чита</span>
+                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="city-menu" id="cityMenu" role="listbox" aria-label="Выбор города">
+                <button class="city-opt active" type="button" data-city="Чита"><span>Чита</span><span>Забайкалье</span></button>
+                <button class="city-opt" type="button" data-city="Москва"><span>Москва</span><span>Центр</span></button>
+                <button class="city-opt" type="button" data-city="Краснодар"><span>Краснодар</span><span>Юг</span></button>
+              </div>
+
+              <button class="cart-trigger" type="button" id="cartOpenBtn" aria-label="Открыть корзину">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                <span class="cart-badge" id="cartCount">0</span>
+              </button>
+            </div>
+
+            <div class="app-screen">
+              <!-- TAB 1: CATALOG -->
+              <div class="tab-pane active" data-pane="catalog">
+                <div class="reminder-card">
+                  <div>
+                    <div class="reminder-pill">Мой огород</div>
+                    <div class="reminder-title">Томат Лаззаро F1 · пора полить</div>
+                    <div class="reminder-sub" id="catalogClimateSub">Чита · риск заморозков до конца мая</div>
+                  </div>
+                  <button class="reminder-go" type="button" data-switch-tab="garden">Открыть →</button>
+                </div>
+
+                <div class="chips" role="tablist" aria-label="Категории семян">
+                  <button class="chip active" type="button" data-filter="all">Все</button>
+                  <button class="chip" type="button" data-filter="tomat">Томаты</button>
+                  <button class="chip" type="button" data-filter="perec">Перцы</button>
+                  <button class="chip" type="button" data-filter="ogurec">Огурцы</button>
+                  <button class="chip" type="button" data-filter="salat">Салат</button>
+                </div>
+
+                <div class="products-grid" id="catalogGrid"></div>
+              </div>
+
+              <!-- TAB 2: GARDEN -->
+              <div class="tab-pane" data-pane="garden">
+                <div id="gardenList" style="display:flex;flex-direction:column;gap:8px"></div>
+
+                <div class="repeat-card">
+                  <h4>Повторить удачный урожай 2025</h4>
+                  <p>Томат Лаззаро F1, Перец Эстрея F1 и Огурец Модесто F1 — в 1 клик прямо в корзину.</p>
+                  <button class="repeat-action" type="button" id="repeatSeasonBtn">Добавить 3 сорта в корзину</button>
+                </div>
+              </div>
+
+              <!-- TAB 3: CALENDAR + CALCULATOR -->
+              <div class="tab-pane" data-pane="calendar">
+                <div class="seg-switch" role="tablist" aria-label="Режим раздела">
+                  <button class="seg-btn active" type="button" data-subview="cal">Календарь</button>
+                  <button class="seg-btn" type="button" data-subview="calc">Калькулятор</button>
+                </div>
+
+                <div id="subviewCal" style="display:flex;flex-direction:column;gap:8px">
+                  <div class="climate-card">
+                    <div class="climate-city" id="climateTitle">Чита · климатический профиль</div>
+                    <div class="climate-text" id="climateText">Риск ночных заморозков до конца мая. В теплицу высаживайте с 15–20 мая, в открытый грунт — в начале июня.</div>
+                  </div>
+                  <div id="todoList" style="display:flex;flex-direction:column;gap:7px"></div>
+                </div>
+
+                <div id="subviewCalc" style="display:none;flex-direction:column;gap:8px">
+                  <div class="calc-box">
+                    <div>
+                      <div class="calc-label">Выберите культуру</div>
+                      <div class="calc-cultures" id="calcCultures">
+                        <button class="cult-btn active" type="button" data-cult="tomat">Томат</button>
+                        <button class="cult-btn" type="button" data-cult="perec">Перец</button>
+                        <button class="cult-btn" type="button" data-cult="ogurec">Огурец</button>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="range-head">
+                        <span class="calc-label" style="margin:0">Длина грядки / теплицы</span>
+                        <span class="range-val" id="rangeLabel">6 м</span>
+                      </div>
+                      <input class="calc-range" id="bedRange" type="range" min="2" max="12" step="1" value="6" aria-label="Длина грядки в метрах" />
+                    </div>
+                    <div class="calc-result">
+                      <div class="calc-res-num" id="calcResNum">Нужно: 2 пачки</div>
+                      <div class="calc-res-sub" id="calcResSub">Примерно 16 кустов · Томат Лаззаро F1 (по 10 сем.)</div>
+                      <button class="repeat-action" type="button" id="calcAddBtn">Добавить 2 пачки в корзину</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- TAB 4: PROFILE -->
+              <div class="tab-pane" data-pane="profile">
+                <div class="profile-bonus">
+                  <div>
+                    <div class="bonus-num">320 бонусов</div>
+                    <div class="bonus-sub">1 бонус = 1 ₽ на следующий заказ</div>
+                  </div>
+                  <span class="bonus-tag">Клуб 2026</span>
+                </div>
+
+                <div class="order-card">
+                  <div class="order-top">
+                    <span>Заказ #4821</span>
+                    <span class="order-status">В пути</span>
+                  </div>
+                  <div class="order-meta">
+                    СДЭК до ПВЗ · трек-код <strong>DS-2048-91</strong><br />
+                    Томат Лаззаро F1, Перец Эстрея F1 · 270 ₽
+                  </div>
+                  <button class="repeat-action" type="button" id="profileRepeatBtn" style="margin-top:4px">Повторить прошлый заказ</button>
+                </div>
+
+                <div class="order-card">
+                  <div class="order-top">
+                    <span>Личный кабинет с сайта</span>
+                  </div>
+                  <div class="order-meta">
+                    История покупок, бонусы и адреса доставки подтягиваются из вашего действующего магазина — повторная регистрация не нужна.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <nav class="tabbar" aria-label="Навигация макета">
+              <button class="tab-btn active" type="button" data-tab="catalog">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+                <span>Каталог</span>
+              </button>
+              <button class="tab-btn" type="button" data-tab="garden">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="M12 12C12 7 7 5 3 6c0 4 3 8 9 6Z"/><path d="M12 12c0-5 5-7 9-6 0 4-3 8-9 6Z"/></svg>
+                <span>Огород</span>
+              </button>
+              <button class="tab-btn" type="button" data-tab="calendar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <span>Календарь</span>
+              </button>
+              <button class="tab-btn" type="button" data-tab="profile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.6-4 5-6 8-6s6.4 2 8 6"/></svg>
+                <span>Профиль</span>
+              </button>
+            </nav>
+
+            <!-- Cart Bottom Sheet -->
+            <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+              <div class="cart-sheet" role="dialog" aria-label="Демо-корзина">
+                <div class="sheet-head">
+                  <h3>Корзина (демо)</h3>
+                  <button class="sheet-close" type="button" id="cartCloseBtn" aria-label="Закрыть корзину">×</button>
+                </div>
+                <div class="cart-items" id="cartItems"></div>
+                <div id="cartExtras" style="display:none;flex-direction:column;gap:9px">
+                  <div>
+                    <div class="calc-label">Способ доставки</div>
+                    <div class="deliv-row" id="delivRow">
+                      <button class="deliv-btn active" type="button" data-deliv="СДЭК">СДЭК</button>
+                      <button class="deliv-btn" type="button" data-deliv="Почта России">Почта РФ</button>
+                      <button class="deliv-btn" type="button" data-deliv="Яндекс Доставка">Яндекс</button>
+                    </div>
+                  </div>
+                  <div class="sheet-total">
+                    <span>Итого</span>
+                    <span id="cartTotal">0 ₽</span>
+                  </div>
+                  <button class="checkout-btn" type="button" id="checkoutBtn">Оформить (демо)</button>
+                </div>
+                <div class="order-done" id="orderDone"></div>
+              </div>
+            </div>
+          </div>
+          <p class="phone-caption">Это интерактивный макет на товарах вашего сайта: нажмите вкладки внизу, смените город или соберите корзину.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BLOCK 2: VARIANTS & MODULES ================= -->
+    <section class="section" id="variants">
+      <div class="container">
+        <div class="section-head">
+          <span class="step-kicker">Шаг 1 · Формат запуска</span>
+          <h2>Варианты и ориентиры по стоимости</h2>
+          <p class="section-lead">Сначала выбираем, где будет жить приложение. Полезные садовые функции можно добавить к любому из трёх вариантов.</p>
+        </div>
+
+        <div class="formats-grid">
+          <article class="format-card">
+            <div class="format-top">
+              <h3 class="format-title">Веб-приложение (на экран телефона)</h3>
+            </div>
+            <div class="format-price">от 35 000 ₽</div>
+            <p class="format-desc">Открывается по ссылке или QR-коду (с сайта, пачки семян, из посылки) и в 1 нажатие ставится иконкой на экран телефона.</p>
+            <ul class="format-notes">
+              <li><strong>Плюс:</strong> самый быстрый и доступный старт, обновления за минуту, без сборов зарубежных магазинов.</li>
+              <li><strong>Ограничение:</strong> нет в поиске App Store и Google Play; на iPhone уведомления приходят только тем, кто добавил иконку на экран.</li>
+            </ul>
+          </article>
+
+          <article class="format-card">
+            <div class="format-top">
+              <h3 class="format-title">Веб-приложение + RuStore</h3>
+            </div>
+            <div class="format-price">от 65 000 ₽</div>
+            <p class="format-desc">На Android официально скачивается из <strong>RuStore</strong> с российскими пуш-уведомлениями. На iPhone ставится иконкой с сайта (как сейчас работают Сбер и Т-Банк).</p>
+            <ul class="format-notes">
+              <li><strong>Плюс:</strong> без зарубежных карт и взносов, быстрая проверка 1–3 дня, покрывает большинство покупателей в РФ.</li>
+              <li><strong>Ограничение:</strong> нет витрины в App Store и Google Play.</li>
+            </ul>
+          </article>
+
+          <article class="format-card featured">
+            <div class="format-top">
+              <h3 class="format-title">Настоящее приложение</h3>
+              <span class="format-badge">Полный формат</span>
+            </div>
+            <div class="format-price">
+              от 90 000 ₽
+              <span class="format-price-sub">база · от 170 000 ₽ «под ключ» с системой удержания</span>
+            </div>
+            <p class="format-desc">Полноценное приложение сразу в <strong>App Store, Google Play и RuStore</strong> на iPhone и Android.</p>
+            <ul class="format-notes">
+              <li><strong>Плюс:</strong> статус бренда, уведомления на iPhone запрашиваются сразу при первом входе, стабильная работа на даче при слабом интернете.</li>
+              <li><strong>Нюанс:</strong> нужны аккаунты магазинов на вашу компанию и прохождение модерации.</li>
+            </ul>
+          </article>
+        </div>
+
+        <h3 class="sub-heading">
+          Шаг 2 · Подключаем полезные фишки
+          <span>Подходят к любому формату — сразу или по этапам</span>
+        </h3>
+
+        <div class="modules-grid">
+          <div class="mod-card">
+            <div class="mod-head">
+              <span class="mod-ic" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="M12 12C12 7 7 5 3 6c0 4 3 8 9 6Z"/><path d="M12 12c0-5 5-7 9-6 0 4-3 8-9 6Z"/></svg>
+              </span>
+              <div class="mod-title">Мой огород и повтор сезона</div>
+            </div>
+            <p class="mod-desc">Купленные семена сохраняются в кабинете, весной удачный сорт заказывают снова в 1 клик.</p>
+          </div>
+
+          <div class="mod-card">
+            <div class="mod-head">
+              <span class="mod-ic" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </span>
+              <div class="mod-title">Календарь под климат города</div>
+            </div>
+            <p class="mod-desc">Сроки посева и предупреждения о заморозках отдельно для Читы, Москвы, юга и других регионов.</p>
+          </div>
+
+          <div class="mod-card">
+            <div class="mod-head">
+              <span class="mod-ic" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/></svg>
+              </span>
+              <div class="mod-title">Калькулятор грядок и теплиц</div>
+            </div>
+            <p class="mod-desc">Считает нужное число пачек по размеру грядки и сразу собирает корзину.</p>
+          </div>
+
+          <div class="mod-card">
+            <div class="mod-head">
+              <span class="mod-ic" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="3" y="15" width="6" height="6" rx="1"/><path d="M15 15h6v6h-6z"/></svg>
+              </span>
+              <div class="mod-title">Сканер пачки (QR)</div>
+            </div>
+            <p class="mod-desc">Покупатель наводит камеру на пакетик и открывает памятку по выращиванию.</p>
+          </div>
+
+          <div class="mod-card">
+            <div class="mod-head">
+              <span class="mod-ic" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12"/><rect x="2" y="7" width="20" height="5" rx="1"/><line x1="12" y1="22" x2="12" y2="7"/></svg>
+              </span>
+              <div class="mod-title">Бонусы и сезонные напоминания</div>
+            </div>
+            <p class="mod-desc">Возвращает клиентов за покупками напрямую, без комиссий маркетплейсов.</p>
+          </div>
+
+          <div class="mod-card">
+            <div class="mod-head">
+              <span class="mod-ic" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </span>
+              <div class="mod-title">ИИ-агроном (по желанию)</div>
+            </div>
+            <p class="mod-desc">Отвечает на вопросы по уходу на базе ваших статей и характеристик сортов.</p>
+          </div>
+        </div>
+
+        <p class="estimate-note">Точную стоимость и сроки фиксируем после проверки вашего сайта (OpenCart) и выбора нужных модулей.</p>
+      </div>
+    </section>
+
+    <!-- ================= BLOCK 3: MODERATION & TERMS ================= -->
+    <section class="section" id="moderation">
+      <div class="container">
+        <div class="section-head">
+          <h2>Простыми словами: модерация и условия работы</h2>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>Как устроена модерация (и зачем она нужна)</h3>
+            <p class="info-intro">Модерация — это проверка приложения сотрудниками Apple, Google и RuStore перед выходом в каталог.</p>
+            <ul class="clean-list">
+              <li><strong>Почему важен «Мой огород»:</strong> Apple не пускает в App Store «просто сайт в рамке» — приложению нужна самостоятельная польза. Садовые функции сразу закрывают это требование.</li>
+              <li><strong>Без комиссии 30%:</strong> на физические товары (семена) комиссия Apple не действует — остаётся ваша привычная оплата (Робокасса, СБП, карты).</li>
+              <li><strong>Сроки проверки:</strong> RuStore — 1–3 дня; App Store — обычно 2–7 дней; Google Play — для нового личного аккаунта требуется 14-дневный тест на 12 телефонах (для аккаунта компании быстрее).</li>
+              <li><strong>Аккаунты на вас:</strong> кабинеты разработчика оформляются на вашу компанию (Apple — $99/год, Google — $25 разово с зарубежной карты; RuStore — бесплатно на ИП/ООО), чтобы приложение полностью принадлежало вам.</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>Как работаем и что важно учесть заранее</h3>
+            <ul class="clean-list">
+              <li><strong>Подключение к текущему сайту:</strong> сначала проверяем доступ к админке OpenCart, чтобы каталог, цены, остатки и заказы подтягивались автоматически.</li>
+              <li><strong>Сервисы на вашем аккаунте:</strong> небольшой российский сервер под «Мой огород» и уведомления (~500–1 500 ₽/мес) и кабинеты магазинов оформляются на вас.</li>
+              <li><strong>Договор и оплата:</strong> 50% предоплата до старта / 50% после проверки на телефоне, до передачи кода и публикации (для крупного запуска «под ключ» возможны 3 этапа: 40 / 30 / 30).</li>
+              <li><strong>Гарантия после запуска:</strong> бесплатное исправление технических ошибок после сдачи.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BLOCK 4: FINAL CTA ================= -->
+    <section class="final-section" id="contact">
+      <div class="container">
+        <div class="final-card">
+          <div>
+            <h3>Подготовила Евгения Гаршина · Разработка веб-сервисов и приложений</h3>
+            <p>Чтобы рассчитать точную смету, напишите, какой формат ближе и есть ли доступ к админке сайта.</p>
+          </div>
+          <div class="final-actions">
+            <a class="btn btn-primary" href="https://t.me/evvalon" target="_blank" rel="noopener">Написать в Telegram</a>
+            <a class="btn btn-soft" href="https://evvalon.ru/works.html" target="_blank" rel="noopener">Смотреть портфолио</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container page-foot">
+    <span>Демо-концепция для «Добрые Семена» · реальные позиции и цены открытого каталога dobryesemena.ru</span>
+    <span>Самозанятая (НПД) · работа по договору с чеком</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const PRODUCTS = [
+        { id: 'tomat', cat: 'tomat', name: 'Томат Лаззаро F1', meta: 'Инд. · 10 сем.', price: 130, badge: 'Хит F1', alt: false, img: 'assets/tomat-lazzaro.webp', stage: 'Пикировка рассады' },
+        { id: 'perec', cat: 'perec', name: 'Перец Эстрея F1', meta: 'Сладкий · 5 сем.', price: 140, badge: 'Для теплиц', alt: true, img: 'assets/perec-estreya.webp', stage: 'Первые всходы' },
+        { id: 'ogurec', cat: 'ogurec', name: 'Огурец Модесто F1', meta: 'Холодостойкий · 5 сем.', price: 110, badge: 'Ранний', alt: false, img: 'assets/ogurec-modesto.webp', stage: 'Подготовка грунта' },
+        { id: 'salat', cat: 'salat', name: 'Салат Айсик', meta: 'Быстрый урожай · 20 сем.', price: 90, badge: 'Хрустящий', alt: true, img: 'assets/salat-aysik.webp', stage: 'Посев на грядку' }
+      ];
+
+      const CITIES = {
+        'Чита': {
+          short: 'Чита · риск заморозков до конца мая',
+          title: 'Чита · климатический профиль',
+          text: 'Риск ночных заморозков до конца мая. В теплицу высаживайте с 15–20 мая, в открытый грунт — в начале июня.',
+          todos: [
+            { text: 'Проверить всходы Томата Лаззаро F1', date: '18-й день · рассада дома' },
+            { text: 'Досвечивать Перец Эстрея F1 до 14 ч', date: 'Короткий световой день' },
+            { text: 'Закалить рассаду перед теплицей', date: 'План на 10–15 мая' }
+          ]
+        },
+        'Москва': {
+          short: 'Москва · высадка в теплицу в мае',
+          title: 'Москва · климатический профиль',
+          text: 'В неотапливаемую теплицу высаживайте в начале мая, в открытый грунт — после 20 мая, когда прогреется почва.',
+          todos: [
+            { text: 'Пикировать Томат Лаззаро F1', date: 'Подготовить стаканчики 0,5 л' },
+            { text: 'Подкормить Перец Эстрея F1', date: 'Раз в 10–12 дней' },
+            { text: 'Посеять Салат Айсик в теплицу', date: 'Можно уже в апреле' }
+          ]
+        },
+        'Краснодар': {
+          short: 'Краснодар · ранняя высадка в апреле',
+          title: 'Краснодар · климатический профиль',
+          text: 'Тёплая весна позволяет высаживать рассаду в теплицу уже в начале апреля, а в грунт — в конце апреля.',
+          todos: [
+            { text: 'Подготовить капельный полив в теплице', date: 'Старт сезона раньше' },
+            { text: 'Высадить Огурец Модесто F1', date: 'Защита от солнца днём' },
+            { text: 'Внести мульчу на грядки', date: 'Чтобы сохранить влагу' }
+          ]
+        }
+      };
+
+      const CALC_INFO = {
+        tomat: { label: 'Томат Лаззаро F1', perMeter: 2.6, packSize: 10, productId: 'tomat' },
+        perec: { label: 'Перец Эстрея F1', perMeter: 3.0, packSize: 5, productId: 'perec' },
+        ogurec: { label: 'Огурец Модесто F1', perMeter: 2.4, packSize: 5, productId: 'ogurec' }
+      };
+
+      let currentCity = 'Чита';
+      let currentFilter = 'all';
+      let currentCalcCult = 'tomat';
+      let selectedDelivery = 'СДЭК';
+      const cart = {}; // productId -> qty
+      const garden = [
+        { id: 'tomat', name: 'Томат Лаззаро F1', day: '18-й день', stage: 'Следующий этап — пикировка', progress: 42, watered: false },
+        { id: 'perec', name: 'Перец Эстрея F1', day: '9-й день', stage: 'Тёплый полив раз в 3 дня', progress: 26, watered: false }
+      ];
+      const todoDone = { 0: false, 1: false, 2: false };
+
+      let toastTimer = null;
+      const toastEl = document.getElementById('toast');
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 1900);
+      }
+
+      function getProduct(id) {
+        return PRODUCTS.find((p) => p.id === id);
+      }
+
+      function totalCartQty() {
+        return Object.values(cart).reduce((a, b) => a + b, 0);
+      }
+
+      function addToCart(productId, qty = 1, silent = false) {
+        cart[productId] = (cart[productId] || 0) + qty;
+        updateCartBadge();
+        renderCatalog();
+        if (!silent) {
+          const p = getProduct(productId);
+          showToast('В корзине: ' + p.name + (qty > 1 ? ' × ' + qty : ''));
+        }
+      }
+
+      function updateCartBadge() {
+        const el = document.getElementById('cartCount');
+        el.textContent = String(totalCartQty());
+        el.classList.remove('bump');
+        void el.offsetWidth;
+        el.classList.add('bump');
+        setTimeout(() => el.classList.remove('bump'), 220);
+      }
+
+      function switchTab(name) {
+        document.querySelectorAll('.tab-pane').forEach((p) => p.classList.toggle('active', p.dataset.pane === name));
+        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === name));
+        document.querySelector('.app-screen').scrollTop = 0;
+      }
+
+      function renderCatalog() {
+        const grid = document.getElementById('catalogGrid');
+        const list = currentFilter === 'all' ? PRODUCTS : PRODUCTS.filter((p) => p.cat === currentFilter);
+        grid.innerHTML = list.map((p) => {
+          const qty = cart[p.id] || 0;
+          return (
+            '<div class="prod-card">' +
+              '<div class="prod-img-wrap">' +
+                '<img src="' + p.img + '" alt="' + p.name + '" />' +
+                '<span class="prod-badge' + (p.alt ? ' alt' : '') + '">' + p.badge + '</span>' +
+              '</div>' +
+              '<div class="prod-body">' +
+                '<div class="prod-name">' + p.name + '</div>' +
+                '<div class="prod-meta">' + p.meta + '</div>' +
+                '<div class="prod-foot">' +
+                  '<span class="prod-price">' + p.price + ' ₽</span>' +
+                  '<button class="add-btn' + (qty ? ' in-cart' : '') + '" type="button" data-add="' + p.id + '">' +
+                    (qty ? 'В корзине · ' + qty : '+ В корзину') +
+                  '</button>' +
+                '</div>' +
+              '</div>' +
+            '</div>'
+          );
+        }).join('');
+
+        grid.querySelectorAll('[data-add]').forEach((btn) => {
+          btn.addEventListener('click', () => addToCart(btn.dataset.add, 1));
+        });
+      }
+
+      function renderGarden() {
+        const box = document.getElementById('gardenList');
+        box.innerHTML = garden.map((item, idx) => (
+          '<div class="garden-hero">' +
+            '<div class="garden-card-top">' +
+              '<span class="garden-tag">' + (item.watered ? 'Полито сегодня' : 'Уход по графику') + '</span>' +
+              '<span class="garden-day">' + item.day + '</span>' +
+            '</div>' +
+            '<div>' +
+              '<div class="garden-name">' + item.name + '</div>' +
+              '<div class="garden-note">' + currentCity + ' · ' + item.stage + '</div>' +
+            '</div>' +
+            '<div class="progress-track"><div class="progress-fill" style="width:' + item.progress + '%;background:' + (item.watered ? '#0E5D5D' : '#9ABF00') + '"></div></div>' +
+            '<div class="progress-meta"><span>До высадки</span><span>' + item.progress + '%</span></div>' +
+            '<button class="mini-btn' + (item.watered ? ' done' : '') + '" type="button" data-water="' + idx + '">' +
+              (item.watered ? 'Полито ✓' : 'Отметить полив') +
+            '</button>' +
+          '</div>'
+        )).join('');
+
+        box.querySelectorAll('[data-water]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const g = garden[Number(btn.dataset.water)];
+            g.watered = !g.watered;
+            g.progress = g.watered ? Math.min(100, g.progress + 12) : Math.max(10, g.progress - 12);
+            renderGarden();
+            if (g.watered) showToast('Полив отмечен: ' + g.name);
+          });
+        });
+      }
+
+      function renderCityAndCalendar() {
+        const info = CITIES[currentCity];
+        document.getElementById('currentCityLabel').textContent = currentCity;
+        document.getElementById('catalogClimateSub').textContent = info.short;
+        document.getElementById('climateTitle').textContent = info.title;
+        document.getElementById('climateText').textContent = info.text;
+
+        const todoBox = document.getElementById('todoList');
+        todoBox.innerHTML = info.todos.map((t, i) => {
+          const done = !!todoDone[i];
+          return (
+            '<button class="todo-item' + (done ? ' done' : '') + '" type="button" data-todo="' + i + '" aria-pressed="' + done + '">' +
+              '<span class="todo-check" aria-hidden="true">' +
+                (done ? '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>' : '') +
+              '</span>' +
+              '<span class="todo-text">' + t.text + '<span class="todo-date">' + t.date + '</span></span>' +
+            '</button>'
+          );
+        }).join('');
+
+        todoBox.querySelectorAll('[data-todo]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.todo);
+            todoDone[idx] = !todoDone[idx];
+            renderCityAndCalendar();
+          });
+        });
+
+        renderGarden();
+      }
+
+      function updateCalc() {
+        const len = Number(document.getElementById('bedRange').value);
+        const cfg = CALC_INFO[currentCalcCult];
+        const bushes = Math.ceil(len * cfg.perMeter);
+        const packs = Math.max(1, Math.ceil(bushes / cfg.packSize));
+        const word = packs === 1 ? 'пачка' : (packs >= 2 && packs <= 4 ? 'пачки' : 'пачек');
+        const wordAcc = packs === 1 ? 'пачку' : (packs >= 2 && packs <= 4 ? 'пачки' : 'пачек');
+        document.getElementById('rangeLabel').textContent = len + ' м';
+        document.getElementById('calcResNum').textContent = 'Нужно: ' + packs + ' ' + word;
+        document.getElementById('calcResSub').textContent = 'Примерно ' + bushes + ' кустов · ' + cfg.label + ' (по ' + cfg.packSize + ' сем.)';
+        const addBtn = document.getElementById('calcAddBtn');
+        addBtn.textContent = 'Добавить ' + packs + ' ' + wordAcc + ' в корзину';
+        addBtn.dataset.packs = String(packs);
+        addBtn.dataset.pid = cfg.productId;
+      }
+
+      function renderCartSheet() {
+        const entries = Object.entries(cart).filter(([, q]) => q > 0);
+        const box = document.getElementById('cartItems');
+        const extras = document.getElementById('cartExtras');
+        const doneEl = document.getElementById('orderDone');
+
+        if (!entries.length) {
+          box.innerHTML = '<div class="empty-msg">Пока пусто. Добавьте семена из каталога или калькулятора.</div>';
+          extras.style.display = 'none';
+          return;
+        }
+
+        doneEl.classList.remove('show');
+        extras.style.display = 'flex';
+        let sum = 0;
+        box.innerHTML = entries.map(([id, qty]) => {
+          const p = getProduct(id);
+          sum += p.price * qty;
+          return (
+            '<div class="cart-line">' +
+              '<div>' +
+                '<div class="cart-line-name">' + p.name + '</div>' +
+                '<div class="cart-line-price">' + p.price + ' ₽ × ' + qty + ' = ' + (p.price * qty) + ' ₽</div>' +
+              '</div>' +
+              '<div class="qty-ctrl">' +
+                '<button class="qty-btn" type="button" data-qty="-1" data-id="' + id + '" aria-label="Уменьшить">−</button>' +
+                '<span class="qty-val">' + qty + '</span>' +
+                '<button class="qty-btn" type="button" data-qty="1" data-id="' + id + '" aria-label="Увеличить">+</button>' +
+              '</div>' +
+            '</div>'
+          );
+        }).join('');
+
+        document.getElementById('cartTotal').textContent = sum + ' ₽';
+
+        box.querySelectorAll('[data-qty]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.id;
+            const delta = Number(btn.dataset.qty);
+            cart[id] = Math.max(0, (cart[id] || 0) + delta);
+            if (!cart[id]) delete cart[id];
+            updateCartBadge();
+            renderCatalog();
+            renderCartSheet();
+          });
+        });
+      }
+
+      // Wire events
+      document.querySelectorAll('.tab-btn').forEach((b) => {
+        b.addEventListener('click', () => switchTab(b.dataset.tab));
+      });
+      document.querySelectorAll('[data-switch-tab]').forEach((b) => {
+        b.addEventListener('click', () => switchTab(b.dataset.switchTab));
+      });
+
+      document.querySelectorAll('[data-filter]').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          currentFilter = chip.dataset.filter;
+          document.querySelectorAll('[data-filter]').forEach((c) => c.classList.remove('active'));
+          chip.classList.add('active');
+          renderCatalog();
+        });
+      });
+
+      // City selector
+      const cityToggle = document.getElementById('cityToggle');
+      const cityMenu = document.getElementById('cityMenu');
+      cityToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const open = cityMenu.classList.toggle('open');
+        cityToggle.setAttribute('aria-expanded', String(open));
+      });
+      document.querySelectorAll('.city-opt').forEach((opt) => {
+        opt.addEventListener('click', () => {
+          currentCity = opt.dataset.city;
+          document.querySelectorAll('.city-opt').forEach((o) => o.classList.remove('active'));
+          opt.classList.add('active');
+          cityMenu.classList.remove('open');
+          cityToggle.setAttribute('aria-expanded', 'false');
+          renderCityAndCalendar();
+          showToast('Регион: ' + currentCity);
+        });
+      });
+      document.addEventListener('click', () => {
+        cityMenu.classList.remove('open');
+        cityToggle.setAttribute('aria-expanded', 'false');
+      });
+
+      // Subview Calendar / Calculator
+      document.querySelectorAll('[data-subview]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const v = btn.dataset.subview;
+          document.querySelectorAll('[data-subview]').forEach((b) => b.classList.toggle('active', b === btn));
+          document.getElementById('subviewCal').style.display = v === 'cal' ? 'flex' : 'none';
+          document.getElementById('subviewCalc').style.display = v === 'calc' ? 'flex' : 'none';
+        });
+      });
+
+      document.querySelectorAll('[data-cult]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentCalcCult = btn.dataset.cult;
+          document.querySelectorAll('[data-cult]').forEach((b) => b.classList.toggle('active', b === btn));
+          updateCalc();
+        });
+      });
+      document.getElementById('bedRange').addEventListener('input', updateCalc);
+      document.getElementById('calcAddBtn').addEventListener('click', (e) => {
+        const pid = e.currentTarget.dataset.pid;
+        const packs = Number(e.currentTarget.dataset.packs);
+        addToCart(pid, packs);
+      });
+
+      // Repeat season buttons
+      function repeatThree() {
+        addToCart('tomat', 1, true);
+        addToCart('perec', 1, true);
+        addToCart('ogurec', 1, true);
+        showToast('Добавлено 3 проверенных сорта в корзину');
+      }
+      document.getElementById('repeatSeasonBtn').addEventListener('click', repeatThree);
+      document.getElementById('profileRepeatBtn').addEventListener('click', repeatThree);
+
+      // Cart sheet
+      const cartOverlay = document.getElementById('cartOverlay');
+      document.getElementById('cartOpenBtn').addEventListener('click', () => {
+        renderCartSheet();
+        cartOverlay.classList.add('open');
+        cartOverlay.setAttribute('aria-hidden', 'false');
+      });
+      function closeCart() {
+        cartOverlay.classList.remove('open');
+        cartOverlay.setAttribute('aria-hidden', 'true');
+      }
+      document.getElementById('cartCloseBtn').addEventListener('click', closeCart);
+      cartOverlay.addEventListener('click', (e) => {
+        if (e.target === cartOverlay) closeCart();
+      });
+
+      document.querySelectorAll('[data-deliv]').forEach((b) => {
+        b.addEventListener('click', () => {
+          selectedDelivery = b.dataset.deliv;
+          document.querySelectorAll('[data-deliv]').forEach((x) => x.classList.toggle('active', x === b));
+        });
+      });
+
+      document.getElementById('checkoutBtn').addEventListener('click', () => {
+        const bought = Object.keys(cart);
+        let addedToGarden = 0;
+        bought.forEach((id) => {
+          const p = getProduct(id);
+          if (!garden.some((g) => g.id === id)) {
+            garden.unshift({ id: p.id, name: p.name, day: 'Новый · день 1', stage: p.stage, progress: 12, watered: false });
+            addedToGarden++;
+          }
+          delete cart[id];
+        });
+        updateCartBadge();
+        renderCatalog();
+        renderGarden();
+        document.getElementById('cartItems').innerHTML = '';
+        document.getElementById('cartExtras').style.display = 'none';
+        const doneEl = document.getElementById('orderDone');
+        doneEl.innerHTML =
+          '<strong>Демо-заказ оформлен!</strong> Доставка: ' + selectedDelivery + ' (' + currentCity + ').<br />' +
+          (addedToGarden
+            ? 'Новые семена (' + addedToGarden + ') уже появились во вкладке «Огород».'
+            : 'Все купленные позиции уже есть в вашем «Огороде».');
+        doneEl.classList.add('show');
+        showToast('Добавлено в «Мой огород»');
+      });
+
+      // Init
+      renderCatalog();
+      renderCityAndCalendar();
+      updateCalc();
+    })();
+  </script>
+</body>
+</html>
